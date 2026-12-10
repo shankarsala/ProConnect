@@ -17,7 +17,7 @@ Developed as an internship team project at **CourseVita**
 
 ---
 
-## 📖 Overview
+##  Overview
 
 **ProConnect** is a full-stack social networking platform inspired by professional and social networking applications such as LinkedIn, Instagram, and Twitter.
 
@@ -34,7 +34,7 @@ The objective was to build a platform where users can:
 
 ---
 
-# 🏢 Internship Information
+#  Internship Information
 
 | Item | Details | Link |
 |------|---------|------|
@@ -48,7 +48,7 @@ The objective was to build a platform where users can:
 
 ---
 
-## 🚀 Features
+##  Features
 
 ### 👤 Authentication
 
@@ -109,7 +109,7 @@ The objective was to build a platform where users can:
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 ### Frontend
 
@@ -146,7 +146,7 @@ The objective was to build a platform where users can:
 
 ---
 
-# 📂 Project Structure
+# Project Structure
 
 ```
 client/
@@ -172,7 +172,7 @@ server/
 
 The project was developed collaboratively during the internship.
 
-### ✅ Completed
+###  Completed
 
 - React Frontend
 - Authentication
@@ -191,7 +191,7 @@ The project was developed collaboratively during the internship.
 
 ---
 
-### ⏳ Planned
+###  Planned
 
 - Backend Integration
 - Real-time Messaging
@@ -216,58 +216,15 @@ This repository is now maintained by **Shankar Sala** and may continue as a pers
 
 ---
 
-# 🤝 Team
+# Team
 
 | Name | Role |
 |------|------|
-| **Shankar Sala** | Repository Owner . Developer |
+| **Shankar Sala** | Developer |
 | **Aryan Divekar** | Developer |
 | **Nishanth Gowda** | Project Mentor |
 
 ---
-
-# 🙏 Acknowledgements
-
-This project was developed during an internship at **CourseVita**.
-Special thanks to:
-- Nishanth Gowda for project mentorship and technical guidance.
-
-The project has been extended and maintained as a personal learning repository.
-
----
-
-# 📚 Learning Outcomes
-
-Through this project, we gained practical experience with:
-
-- React.js
-- MERN Stack Architecture
-- Clerk Authentication
-- MongoDB
-- REST APIs
-- ImageKit
-- Inngest
-- Git & GitHub Collaboration
-- Team Development Workflow
-- Component-Based Architecture
-- Responsive UI Development
-
----
-
-# 🚀 Future Improvements
-
-- Complete backend integration
-- Deploy frontend and backend
-- Real-time notifications
-- Video & voice calling
-- Stories
-- Watch Together
-- Friend recommendations
-- Mobile responsiveness improvements
-- Performance optimization
-
----
-
 # 💻 Local Setup
 
 Clone the repository
@@ -307,10 +264,6 @@ https://github.com/shankarsala/ProConnect
 # 👨‍💻 Repository Maintainer
 
 **Shankar Sala**
-
-GitHub
-
-https://github.com/shankarsala
 
 LinkedIn
 
